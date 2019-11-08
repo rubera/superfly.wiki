@@ -60,12 +60,11 @@ It is very important to have "Landing URL" ending with "/j_superfly_sso_security
 http://localhost:8084/j_superfly_sso_security_check
 </pre>
 
-|!2019-11-08_11-18-55.png!|
+|!http://sandbox.rubera.ru/github/2019-11-08_11-18-55.png!|
 
 After the subsystem is created you will be able to get (or reset) it's main token (on "Edit subsystem" page):
 
-|!2019-11-08_11-24-03.png!|
-
+|!http://sandbox.rubera.ru/github/2019-11-08_11-24-03.png!|
 
 
 h2. Adding new user
